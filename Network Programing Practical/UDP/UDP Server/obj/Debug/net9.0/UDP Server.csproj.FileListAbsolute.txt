@@ -1,0 +1,15 @@
+C:\Users\UG\Documents\UDP Server\bin\Debug\net9.0\UDP Server.exe
+C:\Users\UG\Documents\UDP Server\bin\Debug\net9.0\UDP Server.deps.json
+C:\Users\UG\Documents\UDP Server\bin\Debug\net9.0\UDP Server.runtimeconfig.json
+C:\Users\UG\Documents\UDP Server\bin\Debug\net9.0\UDP Server.dll
+C:\Users\UG\Documents\UDP Server\bin\Debug\net9.0\UDP Server.pdb
+C:\Users\UG\Documents\UDP Server\obj\Debug\net9.0\UDP Server.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UG\Documents\UDP Server\obj\Debug\net9.0\UDP Server.AssemblyInfoInputs.cache
+C:\Users\UG\Documents\UDP Server\obj\Debug\net9.0\UDP Server.AssemblyInfo.cs
+C:\Users\UG\Documents\UDP Server\obj\Debug\net9.0\UDP Server.csproj.CoreCompileInputs.cache
+C:\Users\UG\Documents\UDP Server\obj\Debug\net9.0\UDP Server.sourcelink.json
+C:\Users\UG\Documents\UDP Server\obj\Debug\net9.0\UDP Server.dll
+C:\Users\UG\Documents\UDP Server\obj\Debug\net9.0\refint\UDP Server.dll
+C:\Users\UG\Documents\UDP Server\obj\Debug\net9.0\UDP Server.pdb
+C:\Users\UG\Documents\UDP Server\obj\Debug\net9.0\UDP Server.genruntimeconfig.cache
+C:\Users\UG\Documents\UDP Server\obj\Debug\net9.0\ref\UDP Server.dll

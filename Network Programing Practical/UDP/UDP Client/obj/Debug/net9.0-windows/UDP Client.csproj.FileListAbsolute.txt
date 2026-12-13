@@ -1,0 +1,17 @@
+C:\Users\UG\Documents\UDP Client\bin\Debug\net9.0-windows\UDP Client.exe
+C:\Users\UG\Documents\UDP Client\bin\Debug\net9.0-windows\UDP Client.deps.json
+C:\Users\UG\Documents\UDP Client\bin\Debug\net9.0-windows\UDP Client.runtimeconfig.json
+C:\Users\UG\Documents\UDP Client\bin\Debug\net9.0-windows\UDP Client.dll
+C:\Users\UG\Documents\UDP Client\bin\Debug\net9.0-windows\UDP Client.pdb
+C:\Users\UG\Documents\UDP Client\obj\Debug\net9.0-windows\UDP_Client.Form1.resources
+C:\Users\UG\Documents\UDP Client\obj\Debug\net9.0-windows\UDP Client.csproj.GenerateResource.cache
+C:\Users\UG\Documents\UDP Client\obj\Debug\net9.0-windows\UDP Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UG\Documents\UDP Client\obj\Debug\net9.0-windows\UDP Client.AssemblyInfoInputs.cache
+C:\Users\UG\Documents\UDP Client\obj\Debug\net9.0-windows\UDP Client.AssemblyInfo.cs
+C:\Users\UG\Documents\UDP Client\obj\Debug\net9.0-windows\UDP Client.csproj.CoreCompileInputs.cache
+C:\Users\UG\Documents\UDP Client\obj\Debug\net9.0-windows\UDP Client.sourcelink.json
+C:\Users\UG\Documents\UDP Client\obj\Debug\net9.0-windows\UDP Client.dll
+C:\Users\UG\Documents\UDP Client\obj\Debug\net9.0-windows\refint\UDP Client.dll
+C:\Users\UG\Documents\UDP Client\obj\Debug\net9.0-windows\UDP Client.pdb
+C:\Users\UG\Documents\UDP Client\obj\Debug\net9.0-windows\UDP Client.genruntimeconfig.cache
+C:\Users\UG\Documents\UDP Client\obj\Debug\net9.0-windows\ref\UDP Client.dll
