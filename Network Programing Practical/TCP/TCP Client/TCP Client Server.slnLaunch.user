@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "TCP Client.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\Server\\TCP Server.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

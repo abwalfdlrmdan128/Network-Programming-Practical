@@ -1,0 +1,16 @@
+E:\Network Programing Practical\TCP Client Server\bin\Debug\net9.0-windows\TCP Client.exe
+E:\Network Programing Practical\TCP Client Server\bin\Debug\net9.0-windows\TCP Client.deps.json
+E:\Network Programing Practical\TCP Client Server\bin\Debug\net9.0-windows\TCP Client.runtimeconfig.json
+E:\Network Programing Practical\TCP Client Server\bin\Debug\net9.0-windows\TCP Client.dll
+E:\Network Programing Practical\TCP Client Server\bin\Debug\net9.0-windows\TCP Client.pdb
+E:\Network Programing Practical\TCP Client Server\obj\Debug\net9.0-windows\TCP_Client_Server.Form1.resources
+E:\Network Programing Practical\TCP Client Server\obj\Debug\net9.0-windows\TCP Client.csproj.GenerateResource.cache
+E:\Network Programing Practical\TCP Client Server\obj\Debug\net9.0-windows\TCP Client.GeneratedMSBuildEditorConfig.editorconfig
+E:\Network Programing Practical\TCP Client Server\obj\Debug\net9.0-windows\TCP Client.AssemblyInfoInputs.cache
+E:\Network Programing Practical\TCP Client Server\obj\Debug\net9.0-windows\TCP Client.AssemblyInfo.cs
+E:\Network Programing Practical\TCP Client Server\obj\Debug\net9.0-windows\TCP Client.csproj.CoreCompileInputs.cache
+E:\Network Programing Practical\TCP Client Server\obj\Debug\net9.0-windows\TCP Client.dll
+E:\Network Programing Practical\TCP Client Server\obj\Debug\net9.0-windows\refint\TCP Client.dll
+E:\Network Programing Practical\TCP Client Server\obj\Debug\net9.0-windows\TCP Client.pdb
+E:\Network Programing Practical\TCP Client Server\obj\Debug\net9.0-windows\TCP Client.genruntimeconfig.cache
+E:\Network Programing Practical\TCP Client Server\obj\Debug\net9.0-windows\ref\TCP Client.dll
