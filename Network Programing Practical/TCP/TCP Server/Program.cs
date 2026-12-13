@@ -44,13 +44,9 @@ namespace Server
             }
 
 
-
-
-
-
-
-            
- 
+        client.close();
+        listener.Stop();
+        console.WriteLine("Server stopped.");
         }
 
 
