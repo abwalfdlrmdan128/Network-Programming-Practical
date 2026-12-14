@@ -1,0 +1,17 @@
+C:\Users\UG\Documents\TCP MultiThread Client\bin\Debug\net9.0-windows\TCP MultiThread Client.exe
+C:\Users\UG\Documents\TCP MultiThread Client\bin\Debug\net9.0-windows\TCP MultiThread Client.deps.json
+C:\Users\UG\Documents\TCP MultiThread Client\bin\Debug\net9.0-windows\TCP MultiThread Client.runtimeconfig.json
+C:\Users\UG\Documents\TCP MultiThread Client\bin\Debug\net9.0-windows\TCP MultiThread Client.dll
+C:\Users\UG\Documents\TCP MultiThread Client\bin\Debug\net9.0-windows\TCP MultiThread Client.pdb
+C:\Users\UG\Documents\TCP MultiThread Client\obj\Debug\net9.0-windows\TCP_MultiThread_Client.Form1.resources
+C:\Users\UG\Documents\TCP MultiThread Client\obj\Debug\net9.0-windows\TCP MultiThread Client.csproj.GenerateResource.cache
+C:\Users\UG\Documents\TCP MultiThread Client\obj\Debug\net9.0-windows\TCP MultiThread Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UG\Documents\TCP MultiThread Client\obj\Debug\net9.0-windows\TCP MultiThread Client.AssemblyInfoInputs.cache
+C:\Users\UG\Documents\TCP MultiThread Client\obj\Debug\net9.0-windows\TCP MultiThread Client.AssemblyInfo.cs
+C:\Users\UG\Documents\TCP MultiThread Client\obj\Debug\net9.0-windows\TCP MultiThread Client.csproj.CoreCompileInputs.cache
+C:\Users\UG\Documents\TCP MultiThread Client\obj\Debug\net9.0-windows\TCP MultiThread Client.sourcelink.json
+C:\Users\UG\Documents\TCP MultiThread Client\obj\Debug\net9.0-windows\TCP MultiThread Client.dll
+C:\Users\UG\Documents\TCP MultiThread Client\obj\Debug\net9.0-windows\refint\TCP MultiThread Client.dll
+C:\Users\UG\Documents\TCP MultiThread Client\obj\Debug\net9.0-windows\TCP MultiThread Client.pdb
+C:\Users\UG\Documents\TCP MultiThread Client\obj\Debug\net9.0-windows\TCP MultiThread Client.genruntimeconfig.cache
+C:\Users\UG\Documents\TCP MultiThread Client\obj\Debug\net9.0-windows\ref\TCP MultiThread Client.dll

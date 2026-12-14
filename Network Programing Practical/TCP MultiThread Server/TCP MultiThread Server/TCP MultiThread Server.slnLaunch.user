@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "TCP MultiThread Server.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\TCP MultiThread Client\\TCP MultiThread Client.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

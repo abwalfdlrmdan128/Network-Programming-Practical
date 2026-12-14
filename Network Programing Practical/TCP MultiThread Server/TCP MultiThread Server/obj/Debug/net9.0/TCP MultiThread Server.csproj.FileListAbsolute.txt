@@ -1,0 +1,15 @@
+C:\Users\UG\Documents\TCP MultiThread Server\bin\Debug\net9.0\TCP MultiThread Server.exe
+C:\Users\UG\Documents\TCP MultiThread Server\bin\Debug\net9.0\TCP MultiThread Server.deps.json
+C:\Users\UG\Documents\TCP MultiThread Server\bin\Debug\net9.0\TCP MultiThread Server.runtimeconfig.json
+C:\Users\UG\Documents\TCP MultiThread Server\bin\Debug\net9.0\TCP MultiThread Server.dll
+C:\Users\UG\Documents\TCP MultiThread Server\bin\Debug\net9.0\TCP MultiThread Server.pdb
+C:\Users\UG\Documents\TCP MultiThread Server\obj\Debug\net9.0\TCP MultiThread Server.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UG\Documents\TCP MultiThread Server\obj\Debug\net9.0\TCP MultiThread Server.AssemblyInfoInputs.cache
+C:\Users\UG\Documents\TCP MultiThread Server\obj\Debug\net9.0\TCP MultiThread Server.AssemblyInfo.cs
+C:\Users\UG\Documents\TCP MultiThread Server\obj\Debug\net9.0\TCP MultiThread Server.csproj.CoreCompileInputs.cache
+C:\Users\UG\Documents\TCP MultiThread Server\obj\Debug\net9.0\TCP MultiThread Server.sourcelink.json
+C:\Users\UG\Documents\TCP MultiThread Server\obj\Debug\net9.0\TCP MultiThread Server.dll
+C:\Users\UG\Documents\TCP MultiThread Server\obj\Debug\net9.0\refint\TCP MultiThread Server.dll
+C:\Users\UG\Documents\TCP MultiThread Server\obj\Debug\net9.0\TCP MultiThread Server.pdb
+C:\Users\UG\Documents\TCP MultiThread Server\obj\Debug\net9.0\TCP MultiThread Server.genruntimeconfig.cache
+C:\Users\UG\Documents\TCP MultiThread Server\obj\Debug\net9.0\ref\TCP MultiThread Server.dll
