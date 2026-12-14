@@ -1,0 +1,15 @@
+C:\Users\UG\Documents\HTTPServer\bin\Debug\net9.0\HTTPServer.exe
+C:\Users\UG\Documents\HTTPServer\bin\Debug\net9.0\HTTPServer.deps.json
+C:\Users\UG\Documents\HTTPServer\bin\Debug\net9.0\HTTPServer.runtimeconfig.json
+C:\Users\UG\Documents\HTTPServer\bin\Debug\net9.0\HTTPServer.dll
+C:\Users\UG\Documents\HTTPServer\bin\Debug\net9.0\HTTPServer.pdb
+C:\Users\UG\Documents\HTTPServer\obj\Debug\net9.0\HTTPServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UG\Documents\HTTPServer\obj\Debug\net9.0\HTTPServer.AssemblyInfoInputs.cache
+C:\Users\UG\Documents\HTTPServer\obj\Debug\net9.0\HTTPServer.AssemblyInfo.cs
+C:\Users\UG\Documents\HTTPServer\obj\Debug\net9.0\HTTPServer.csproj.CoreCompileInputs.cache
+C:\Users\UG\Documents\HTTPServer\obj\Debug\net9.0\HTTPServer.sourcelink.json
+C:\Users\UG\Documents\HTTPServer\obj\Debug\net9.0\HTTPServer.dll
+C:\Users\UG\Documents\HTTPServer\obj\Debug\net9.0\refint\HTTPServer.dll
+C:\Users\UG\Documents\HTTPServer\obj\Debug\net9.0\HTTPServer.pdb
+C:\Users\UG\Documents\HTTPServer\obj\Debug\net9.0\HTTPServer.genruntimeconfig.cache
+C:\Users\UG\Documents\HTTPServer\obj\Debug\net9.0\ref\HTTPServer.dll

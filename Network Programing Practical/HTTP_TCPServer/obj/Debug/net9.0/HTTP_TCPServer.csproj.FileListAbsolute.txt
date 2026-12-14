@@ -1,0 +1,15 @@
+C:\Users\UG\Documents\HTTP_TCPServer\bin\Debug\net9.0\HTTP_TCPServer.exe
+C:\Users\UG\Documents\HTTP_TCPServer\bin\Debug\net9.0\HTTP_TCPServer.deps.json
+C:\Users\UG\Documents\HTTP_TCPServer\bin\Debug\net9.0\HTTP_TCPServer.runtimeconfig.json
+C:\Users\UG\Documents\HTTP_TCPServer\bin\Debug\net9.0\HTTP_TCPServer.dll
+C:\Users\UG\Documents\HTTP_TCPServer\bin\Debug\net9.0\HTTP_TCPServer.pdb
+C:\Users\UG\Documents\HTTP_TCPServer\obj\Debug\net9.0\HTTP_TCPServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UG\Documents\HTTP_TCPServer\obj\Debug\net9.0\HTTP_TCPServer.AssemblyInfoInputs.cache
+C:\Users\UG\Documents\HTTP_TCPServer\obj\Debug\net9.0\HTTP_TCPServer.AssemblyInfo.cs
+C:\Users\UG\Documents\HTTP_TCPServer\obj\Debug\net9.0\HTTP_TCPServer.csproj.CoreCompileInputs.cache
+C:\Users\UG\Documents\HTTP_TCPServer\obj\Debug\net9.0\HTTP_TCPServer.sourcelink.json
+C:\Users\UG\Documents\HTTP_TCPServer\obj\Debug\net9.0\HTTP_TCPServer.dll
+C:\Users\UG\Documents\HTTP_TCPServer\obj\Debug\net9.0\refint\HTTP_TCPServer.dll
+C:\Users\UG\Documents\HTTP_TCPServer\obj\Debug\net9.0\HTTP_TCPServer.pdb
+C:\Users\UG\Documents\HTTP_TCPServer\obj\Debug\net9.0\HTTP_TCPServer.genruntimeconfig.cache
+C:\Users\UG\Documents\HTTP_TCPServer\obj\Debug\net9.0\ref\HTTP_TCPServer.dll
