@@ -1,0 +1,15 @@
+C:\Users\UG\Documents\FtpClientApp\bin\Debug\net9.0\FtpClientApp.exe
+C:\Users\UG\Documents\FtpClientApp\bin\Debug\net9.0\FtpClientApp.deps.json
+C:\Users\UG\Documents\FtpClientApp\bin\Debug\net9.0\FtpClientApp.runtimeconfig.json
+C:\Users\UG\Documents\FtpClientApp\bin\Debug\net9.0\FtpClientApp.dll
+C:\Users\UG\Documents\FtpClientApp\bin\Debug\net9.0\FtpClientApp.pdb
+C:\Users\UG\Documents\FtpClientApp\obj\Debug\net9.0\FtpClientApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UG\Documents\FtpClientApp\obj\Debug\net9.0\FtpClientApp.AssemblyInfoInputs.cache
+C:\Users\UG\Documents\FtpClientApp\obj\Debug\net9.0\FtpClientApp.AssemblyInfo.cs
+C:\Users\UG\Documents\FtpClientApp\obj\Debug\net9.0\FtpClientApp.csproj.CoreCompileInputs.cache
+C:\Users\UG\Documents\FtpClientApp\obj\Debug\net9.0\FtpClientApp.sourcelink.json
+C:\Users\UG\Documents\FtpClientApp\obj\Debug\net9.0\FtpClientApp.dll
+C:\Users\UG\Documents\FtpClientApp\obj\Debug\net9.0\refint\FtpClientApp.dll
+C:\Users\UG\Documents\FtpClientApp\obj\Debug\net9.0\FtpClientApp.pdb
+C:\Users\UG\Documents\FtpClientApp\obj\Debug\net9.0\FtpClientApp.genruntimeconfig.cache
+C:\Users\UG\Documents\FtpClientApp\obj\Debug\net9.0\ref\FtpClientApp.dll

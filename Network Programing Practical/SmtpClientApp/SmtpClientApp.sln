@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmtpClientApp", "SmtpClientApp.csproj", "{8C52B772-0D7B-44CC-8278-FE577DBC3525}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8C52B772-0D7B-44CC-8278-FE577DBC3525}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8C52B772-0D7B-44CC-8278-FE577DBC3525}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8C52B772-0D7B-44CC-8278-FE577DBC3525}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8C52B772-0D7B-44CC-8278-FE577DBC3525}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1ECA3678-1346-4FB5-963F-7BA4822B8467}
+	EndGlobalSection
+EndGlobal
