@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\UG\\Documents\\HTTPServer\\HTTPServer.csproj": {}
+    "C:\\Users\\UG\\Documents\\GitHub\\Network Programming Practical\\Network Programing Practical\\HTTPServer\\HTTPServer.csproj": {}
   },
   "projects": {
-    "C:\\Users\\UG\\Documents\\HTTPServer\\HTTPServer.csproj": {
+    "C:\\Users\\UG\\Documents\\GitHub\\Network Programming Practical\\Network Programing Practical\\HTTPServer\\HTTPServer.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\UG\\Documents\\HTTPServer\\HTTPServer.csproj",
+        "projectUniqueName": "C:\\Users\\UG\\Documents\\GitHub\\Network Programming Practical\\Network Programing Practical\\HTTPServer\\HTTPServer.csproj",
         "projectName": "HTTPServer",
-        "projectPath": "C:\\Users\\UG\\Documents\\HTTPServer\\HTTPServer.csproj",
+        "projectPath": "C:\\Users\\UG\\Documents\\GitHub\\Network Programming Practical\\Network Programing Practical\\HTTPServer\\HTTPServer.csproj",
         "packagesPath": "C:\\Users\\UG\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\UG\\Documents\\HTTPServer\\obj\\",
+        "outputPath": "C:\\Users\\UG\\Documents\\GitHub\\Network Programming Practical\\Network Programing Practical\\HTTPServer\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

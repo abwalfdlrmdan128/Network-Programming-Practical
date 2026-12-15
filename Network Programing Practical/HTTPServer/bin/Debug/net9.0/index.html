@@ -68,15 +68,17 @@
   <main class="card">
     <h1>C# HTTPServer Test Page</h1>
     <p>Served over <code>http://localhost:5000/index.html</code> with UTF-8 encoding.</p>
-    <button id="testBtn" type="button">Test Client Interaction</button>
-    <div id="status" aria-live="polite"></div>
+    <button id="testBtn" type="button" onclick="handleTestClick()">Test Client Interaction</button>
+<div id="status" aria-live="polite"></div>
   </main>
 
   <script>
-    document.getElementById("testBtn").addEventListener("click", function () {
-      document.getElementById("status").textContent =
-        "Page is active at " + new Date().toLocaleTimeString();
-    });
-  </script>
+  function handleTestClick() {
+    var statusEl = document.getElementById("status");
+    if (statusEl) {
+      statusEl.innerText = "Page is active at " + new Date().toLocaleTimeString();
+    }
+  }
+</script>
 </body>
 </html>

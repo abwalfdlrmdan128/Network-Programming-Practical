@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\UG\\Documents\\HTTPServer\\",
+  "WorkspaceRootPath": "C:\\Users\\UG\\Documents\\GitHub\\Network Programming Practical\\Network Programing Practical\\HTTPServer\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0B88C15E-BA8F-4E0E-9DEA-192AC1CD5C26}|HTTPServer.csproj|c:\\users\\ug\\documents\\httpserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0B88C15E-BA8F-4E0E-9DEA-192AC1CD5C26}|HTTPServer.csproj|c:\\users\\ug\\documents\\github\\network programming practical\\network programing practical\\httpserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0B88C15E-BA8F-4E0E-9DEA-192AC1CD5C26}|HTTPServer.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -24,11 +24,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\UG\\Documents\\HTTPServer\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\UG\\Documents\\GitHub\\Network Programming Practical\\Network Programing Practical\\HTTPServer\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\UG\\Documents\\HTTPServer\\Program.cs",
+              "ToolTip": "C:\\Users\\UG\\Documents\\GitHub\\Network Programming Practical\\Network Programing Practical\\HTTPServer\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAPAAAAAAAAAA==",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAFkAAABQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T15:56:45.553Z",
               "EditorCaption": ""
