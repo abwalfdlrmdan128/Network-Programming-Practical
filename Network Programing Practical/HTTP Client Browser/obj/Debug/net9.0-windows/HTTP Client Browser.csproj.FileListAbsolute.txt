@@ -1,0 +1,17 @@
+C:\Users\UG\Documents\HTTP Client Browser\bin\Debug\net9.0-windows\HTTP Client Browser.exe
+C:\Users\UG\Documents\HTTP Client Browser\bin\Debug\net9.0-windows\HTTP Client Browser.deps.json
+C:\Users\UG\Documents\HTTP Client Browser\bin\Debug\net9.0-windows\HTTP Client Browser.runtimeconfig.json
+C:\Users\UG\Documents\HTTP Client Browser\bin\Debug\net9.0-windows\HTTP Client Browser.dll
+C:\Users\UG\Documents\HTTP Client Browser\bin\Debug\net9.0-windows\HTTP Client Browser.pdb
+C:\Users\UG\Documents\HTTP Client Browser\obj\Debug\net9.0-windows\HTTP_Client_Browser.Form1.resources
+C:\Users\UG\Documents\HTTP Client Browser\obj\Debug\net9.0-windows\HTTP Client Browser.csproj.GenerateResource.cache
+C:\Users\UG\Documents\HTTP Client Browser\obj\Debug\net9.0-windows\HTTP Client Browser.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UG\Documents\HTTP Client Browser\obj\Debug\net9.0-windows\HTTP Client Browser.AssemblyInfoInputs.cache
+C:\Users\UG\Documents\HTTP Client Browser\obj\Debug\net9.0-windows\HTTP Client Browser.AssemblyInfo.cs
+C:\Users\UG\Documents\HTTP Client Browser\obj\Debug\net9.0-windows\HTTP Client Browser.csproj.CoreCompileInputs.cache
+C:\Users\UG\Documents\HTTP Client Browser\obj\Debug\net9.0-windows\HTTP Client Browser.sourcelink.json
+C:\Users\UG\Documents\HTTP Client Browser\obj\Debug\net9.0-windows\HTTP Client Browser.dll
+C:\Users\UG\Documents\HTTP Client Browser\obj\Debug\net9.0-windows\refint\HTTP Client Browser.dll
+C:\Users\UG\Documents\HTTP Client Browser\obj\Debug\net9.0-windows\HTTP Client Browser.pdb
+C:\Users\UG\Documents\HTTP Client Browser\obj\Debug\net9.0-windows\HTTP Client Browser.genruntimeconfig.cache
+C:\Users\UG\Documents\HTTP Client Browser\obj\Debug\net9.0-windows\ref\HTTP Client Browser.dll
